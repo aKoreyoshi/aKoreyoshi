@@ -6,6 +6,7 @@
 
 - 🌱 我是一个初学者，请多多指教！
 - 😄 暂时没有多余的东西...
+- 🔭 目前自己在摆弄一些小玩意。
 
 <!--
 **aKoreyoshi/aKoreyoshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
