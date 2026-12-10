@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Patrick+Hand&size=28&pause=1000&color=BC34F7&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Kairos.+Welcome+to+my+channel" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Patrick+Hand&size=28&pause=1000&color=BC34F7&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Koreyoshi.+Welcome+to+my+channel" alt="Typing SVG" /></a>
 </p>
 
 - 🌱 我是一个初学者，请多多指教！
